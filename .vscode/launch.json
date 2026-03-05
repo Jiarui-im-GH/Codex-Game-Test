@@ -1,0 +1,19 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Snake Game",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/snake_game.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Minesweeper",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/minesweeper.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
